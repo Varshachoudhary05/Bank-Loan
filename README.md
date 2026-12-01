@@ -1,1 +1,1 @@
-# Bank-Loan
+This project provides a comprehensive Bank Loan Report designed to monitor lending operations, evaluate portfolio health, and track loan performance over time. By analyzing application trends, approval rates, repayment statuses, and risk grades, the report supports data-driven credit decisions and lending strategy optimization.
